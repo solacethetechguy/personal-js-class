@@ -138,10 +138,23 @@ for (let o = 0; o < 5; o++){
 
 //functions
 //function declaration(defining a function)
-function square(number) {
-    return number * number;
+// function name4(params){
+//     //statement
+// }
+
+// //a function expression
+// const name1 = function(params){
+//     //statement
+// }
+
+// //an arrow function  most mordern
+// const name3 = (params) => {
+//     //statement
+// }
+
+function sol(name) {
+    console.log(` hello ${name} welcome to the world of javascript`);
 }
-//function calling (calling a function)
-const result = square(5);
-console.log(result); 
- 
+sol('solace');
+
+//arrow function
